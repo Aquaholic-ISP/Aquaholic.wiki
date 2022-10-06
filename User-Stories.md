@@ -20,8 +20,8 @@ I want to know how much water I drink each day.
 So I can keep track of the progress that I have made.
 
 Acceptance Criteria:
-- [ ] Given that I am an authenticated person on the input page, When I enter the amount of water that I drink each day, Then it will update the amount of water as a bar graph on the history page.
-- [ ] Given that I'm an authenticated person on the input page, When I enter the amount of water I drink today, Then it will redirect me to the progress page and the amount of water will be updated based on the current amount of water I entered.
+- [ ] Given that I am an authenticated person on the input page, When I enter the amount of water that I drink each day and save, Then in a history page, the bar graph illustrating my water intake amount in each day will be updated accordingly.
+- [ ] Given that I am an authenticated person on the input page, When I enter the amount of water I drink today and save, Then it will redirect me to the progress page and the progress bar showing the amount of water that I drink will be updated based on the current amount of water I entered.
 
 
  
