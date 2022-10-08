@@ -15,9 +15,7 @@ Acceptance Criteria:
 - [ ] Given that I am an authenticated person on the progress page, When I set up the schedule, Then I will be notified during the day to drink water.
 
 ## **3. See my water intake progress**
-As a person who wants to change water drinking behavior,
-I want to know how much water I drink each day.
-So I can keep track of the progress that I have made.
+As a person who drinks less water, I want to know how much water I drink daily. So I can drink enough water.
 
 Acceptance Criteria:
 - [ ] Given that I am an authenticated person on the input page, When I enter the amount of water that I drink each day and save, Then in a history page, the bar graph illustrating my water intake amount in each day will be updated accordingly.
