@@ -12,7 +12,7 @@ I want something to remind me to drink water.
 So that I can keep hydrated during the day.
 
 Acceptance Criteria:
-- [ ] Given that I am an authenticated person on the progress page, When I set up the schedule, Then I will be notified during the day to drink water.
+- [ ] Given that I am an authenticated person on the progress page, When I set up the schedule, Then I will be notified during the day to drink water according to the schedule.
 
 ## **3. See my water intake progress**
 As a person who drinks less water, I want to know how much water I drink daily. So I can drink enough water.
