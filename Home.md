@@ -6,4 +6,4 @@ Project documentation for the Aquaholic web application project.
 * [[Iteration1 Plan]]
 * [[Retrospective Summary]]
 Task Board
-* [[Iteration1]](https://trello.com/b/vs424kgg/iteration1)
+* [Iteration1](https://trello.com/b/vs424kgg/iteration1)
