@@ -5,7 +5,7 @@
 | 1| No major feature will be add yet.  |
 | 2 | Home page of website|
 |  | User will be able to calculate the amount of water |
-|  |  Using can login |
+|  |  User can login |
 | 3 | Progress and Setup page for website |
 |  | Notification feature remind user to drink according to user’s schedule from setup page |
 | 4 | Input and History page |
