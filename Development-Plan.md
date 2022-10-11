@@ -1,5 +1,7 @@
 ## Timeline
 
+This project will be divided in 6 iterations. Each iteration has a duration of 1 week.
+
 | Iterations    | Features      |
 | ------------- |:-------------:| 
 | 1| No major feature will be add yet.  |
