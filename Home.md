@@ -1,7 +1,7 @@
 Project documentation for the Aquaholic web application project.
 
 * [[Vision Statement]]
-* [[[Requirements]]
+* [[Requirements]]
 * [[User Stories]]
 * [[Development Plan]]
 * [[Iteration1 Plan]]
