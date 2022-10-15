@@ -10,3 +10,6 @@ Project documentation for the Aquaholic web application project.
 
 Task Board
 * [Iteration1](https://trello.com/b/vs424kgg/iteration1)
+
+References
+* [[Send notification via Line]]
