@@ -19,4 +19,6 @@ if __name__ == "__main__":
 
 
 Reference
-https://medium.com/@pattanapong.sriph/สร้าง-line-notify-ด้วยภาษา-python-โดยใช้-pycharm-867de316ced0
+
+[สร้าง Line notify ด้วยภาษา Python โดยใช้ PyCharm](https://medium.com/@pattanapong.sriph/สร้าง-line-notify-ด้วยภาษา-python-โดยใช้-pycharm-867de316ced0)
+[LINE Notify API Document](https://notify-bot.line.me/doc/en/)
