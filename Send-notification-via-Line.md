@@ -1,3 +1,7 @@
+Simple steps to send notification via LINE:
+1. Add friend with LINE Notify.
+2. Generate token from this [link](https://notify-bot.line.me/en/).
+3. In your python IDE, write the code below.
 ```
 import requests
 
@@ -16,9 +20,12 @@ if __name__ == "__main__":
     msg = "Make sure to drink 200 ml to reach your goal"
     send_notification(msg)
 ```
+4. When run the code, LINE Notify will send the message to you.
+
+![IMG_4789](https://user-images.githubusercontent.com/92819559/195993608-aa1c6e3c-bad7-45fa-858a-b1155b9a7754.PNG)
 
 
-Reference
+References
 
-[สร้าง Line notify ด้วยภาษา Python โดยใช้ PyCharm](https://medium.com/@pattanapong.sriph/สร้าง-line-notify-ด้วยภาษา-python-โดยใช้-pycharm-867de316ced0)
+[สร้าง Line notify ด้วยภาษา Python โดยใช้ PyCharm](https://medium.com/@pattanapong.sriph/สร้าง-line-notify-ด้วยภาษา-python-โดยใช้-pycharm-867de316ced0) \
 [LINE Notify API Document](https://notify-bot.line.me/doc/en/)
