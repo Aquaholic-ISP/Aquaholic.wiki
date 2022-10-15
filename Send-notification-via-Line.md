@@ -1,6 +1,6 @@
 Simple steps to send notification via LINE:
 1. Add friend with LINE Notify.
-2. Generate token from this [link](https://notify-bot.line.me/en/).
+2. Developers can generate token from this [link](https://notify-bot.line.me/en/). When users login using OAuth, the token can be accessed using access_token according to [LINE Notify API Document](https://notify-bot.line.me/doc/en/). 
 3. In your python IDE, write the code below.
 ```
 import requests
