@@ -8,7 +8,7 @@ import requests
 
 def send_notification(message):
     url = 'https://notify-api.line.me/api/notify'
-    token = '1HC90jmVLAXe1HUGcqzvoEu9aaXMqMw1fTgH2UrNGKV'
+    token = 'the generated token'
     headers = {'content-type': 'application/x-www-form-urlencoded',
                'Authorization': 'Bearer ' + token}
 
