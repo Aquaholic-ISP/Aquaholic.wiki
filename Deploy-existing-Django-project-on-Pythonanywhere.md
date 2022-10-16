@@ -14,6 +14,7 @@ Use bash console in PythonAnywhere and clone your project.
 `git clone https://github.com/myusername/myproject.git`
 
 -------------
+
 ### 2. Set up virtualenv and other requirement ###
 Again, in bash console, create and name the virtualenv after your project including select python version.
 
@@ -59,8 +60,10 @@ application = get_wsgi_application()
 Save the file, then hit the Reload button for your domain.
 -------------------
 ### Database set up ###
+
 Using bash console, cd to your project directory where `manage.py` is, and then run:
 `./manage.py migrate`
+
 -------------------
 After do all the things that constructed above, it will not work yet. You will have to go to your `setting.py`, access through File tab, in `ALLOWED_HOST=[]`, you will have to either add `*` which means you allowed your project to be hosted by anywhere or you can add just the url you want.
 
