@@ -57,7 +57,9 @@ application = get_wsgi_application()
 #import django.core.handlers.wsgi
 #application = django.core.handlers.wsgi.WSGIHandler()
 ```
+
 Save the file, then hit the Reload button for your domain.
+
 -------------------
 ### Database set up ###
 
