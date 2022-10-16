@@ -10,6 +10,7 @@ The step involved:
 ### 1. Upload your code to PythonAnywhere ###
 
 Use bash console in PythonAnywhere and clone your project.
+
 `git clone https://github.com/myusername/myproject.git`
 
 -------------
