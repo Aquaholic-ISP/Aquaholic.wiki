@@ -13,4 +13,4 @@ Task Board
 
 Others
 * [[Send notification via Line]]
-* [[Deploy website on Pythonanywhere]]
+* [[Deploy existing Django project on Pythonanywhere]]
