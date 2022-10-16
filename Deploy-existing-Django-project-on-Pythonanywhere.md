@@ -34,8 +34,9 @@ Before you get to this stage, I suggest you know:
 * (optional) Enter the path to your project folder in the Code section on the web tab, eg /home/myusername/mysite in Source code and Working directory for a convenient hyperlink.
 
 **Edit WSGI file**
+
 This WSGI file is a different one from your Django project. The one you need to set up is inside the Code tab, look like this: `/var/www/yourusername_pythonanywhere_com_wsgi.py` or `/var/www/www_yourdomain_com_wsgi.py`. Click on it and it will take you to the editor page where you can modify it. 
-It the file, you should comment everything out except the Django section or delete everything and use the following code:
+In the file, you should comment everything out except the Django section or delete everything and use the following code:
 ```
 # +++++++++++ DJANGO +++++++++++
 # To use your own Django app use code like this:
