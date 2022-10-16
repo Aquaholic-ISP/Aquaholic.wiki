@@ -70,3 +70,8 @@ Using bash console, cd to your project directory where `manage.py` is, and then 
 After do all the things that constructed above, it will not work yet. You will have to go to your `setting.py`, access through File tab, in `ALLOWED_HOST=[]`, you will have to either add `*` which means you allowed your project to be hosted by anywhere or you can add just the url you want.
 
 Everything should work smoothly after this.
+
+-----------
+Reference:
+https://help.pythonanywhere.com/pages/DeployExistingDjangoProject/
+https://www.youtube.com/watch?v=1oOr7o3Cx1Y
