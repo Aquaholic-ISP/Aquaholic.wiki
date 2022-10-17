@@ -8,6 +8,11 @@ GitHub Actions is a continuous integration and continuous delivery (CI/CD) platf
 5. Runners is a server that runs your workflows when they're triggered. Each runner can run a single job at a time.
 
 
+## Creating workflow
+1. Create a .github/workflows directory in your repository on GitHub.
+2. In the .github/workflows directory, create a yml file.
+
+
 
 
 
@@ -15,3 +20,4 @@ GitHub Actions is a continuous integration and continuous delivery (CI/CD) platf
 
 ## Reference
 https://towardsdatascience.com/github-actions-everything-you-need-to-know-to-get-started-537f1dffa0ed
+https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions#the-components-of-github-actions
