@@ -9,8 +9,17 @@ GitHub Actions is a continuous integration and continuous delivery (CI/CD) platf
 
 
 ## Creating workflow
+creat on your repository
 1. Create a .github/workflows directory in your repository on GitHub.
 2. In the .github/workflows directory, create a yml file.
+3. Copy the following YAML contents into the yml file.
+4. Commit these change to git repository
+
+or
+Use Action to create
+1. Go to Action page and select the CI package that you would like to use
+2. Change your yml file if you want.
+3. click on start commit button.
 
 
 
