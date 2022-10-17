@@ -6,6 +6,8 @@ Project documentation for the Aquaholic web application project.
 * [[Development Plan]]
 * [[Iteration1 Plan]]
 * [[Retrospective Summary]] 
+
+UML Diagram
 * [[UML]]
 
 Task Board
