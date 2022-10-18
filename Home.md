@@ -17,3 +17,4 @@ Others
 * [[Send notification via Line]]
 * [[Deploy existing Django project on Pythonanywhere]]
 * [[Continuous Integration Server using GitHub Actions]]
+* [[Authentication via Line]]
