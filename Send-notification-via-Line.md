@@ -12,7 +12,7 @@ def send_notification(message):
     headers = {'content-type': 'application/x-www-form-urlencoded',
                'Authorization': 'Bearer ' + token}
 
-    r = requests.post(url, headers=headers, data={'message': msg})
+    r = requests.post(url, headers=headers, data={'message': message})
     print(r.text)
 
 
