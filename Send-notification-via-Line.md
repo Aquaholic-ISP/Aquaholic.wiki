@@ -29,4 +29,4 @@ References
 
 [สร้าง Line notify ด้วยภาษา Python โดยใช้ PyCharm](https://medium.com/@pattanapong.sriph/สร้าง-line-notify-ด้วยภาษา-python-โดยใช้-pycharm-867de316ced0) \
 [LINE Notify API Document](https://notify-bot.line.me/doc/en/)
-https://www.tutor4dev.com/article/2017-11-24-line-notify-service
+[ใช้งาน LINE Notify Service](https://www.tutor4dev.com/article/2017-11-24-line-notify-service)
