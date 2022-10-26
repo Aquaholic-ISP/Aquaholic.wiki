@@ -3,7 +3,7 @@ The goal of this iteration is to create the set up that allows authenticated use
 
 ## Features
 1. Create a setup page that receives wake up and sleep time. The wake up and sleep time will be used to calculate the total hours that they are awake. Then, use that total awake hours to calculate the amount of water users should drink per hour. 
-2. After user generate a new schedule in the setup page, they will be brought to the progress page where they can see how much water has been consumed during the day. The progress page has a bar chart and the table showing the amount of water and time to drink.
+2. After user generate a new schedule in the setup page, they will be brought to the progress page where they can see how much water has been consumed during the day. The progress page has the table showing the amount of water and time to drink.
 3. Users will be notified to drink water via Line according to the schedule in the progress page.
 
 ## Milestone
