@@ -26,7 +26,12 @@ if __name__ == "__main__":
 
 
 References
-
+User has to generate token from line notify website.
 [สร้าง Line notify ด้วยภาษา Python โดยใช้ PyCharm](https://medium.com/@pattanapong.sriph/สร้าง-line-notify-ด้วยภาษา-python-โดยใช้-pycharm-867de316ced0) \
 [LINE Notify API Document](https://notify-bot.line.me/doc/en/) <br>
+
+When user give permission on our site, we can get the token of user.
 [ใช้งาน LINE Notify Service](https://www.tutor4dev.com/article/2017-11-24-line-notify-service)
+
+Send notification to user as a scheduled task (need to run server first)
+[Python Django Tutorial | CRON Job | Schedule Task Run at Specific Time](https://www.youtube.com/watch?v=MDjVZ6KIUic)
