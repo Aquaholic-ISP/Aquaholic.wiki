@@ -16,6 +16,7 @@ UML Diagram
 
 Others
 * [[Send notification via Line]]
+* [[Scheduling tasks via django-crontab]]
 * [[Deploy existing Django project on Pythonanywhere]]
 * [[Continuous Integration Server using GitHub Actions]]
 * [[Authentication via Line]]
