@@ -24,7 +24,7 @@ if __name__ == "__main__":
 
 ![IMG_4789](https://user-images.githubusercontent.com/92819559/195993608-aa1c6e3c-bad7-45fa-858a-b1155b9a7754.PNG)
 
-## Way 2: When user give permission on our site, we can get the token of user.
+## Way 2: When user give permission on our site, we can get the token from user.
 1. First, developers need to create [Line Notify service](https://notify-bot.line.me/my/services/) of his own application to get the client ID and client secret.
 2. While creating the service, developers have to specify the redirect_uri/callback url, which is the url that will be called after users allow notification from line authorization page.
 3. Then, somewhere in your code redirect user to the link below.
@@ -65,13 +65,38 @@ def get_access_token(code):
     return r.json()['access_token']
 ```
 
+Example when calling the function:
 ```
 class NotificationCallback(generic.DetailView):
     """A class that handles the callback after user authorize notification."""
 
     def get(self, request, *args, **kwargs):
         code = request.GET['code'] # get the code
+        token = get_access_token(code) # get the access token
 ```
+6. Now, you are ready to send notification. The only thing you have to do is put the token in the function below.
+
+```
+def send_notification(message, token):
+    url = 'https://notify-api.line.me/api/notify'
+    token = token
+    headers = {'content-type': 'application/x-www-form-urlencoded',
+               'Authorization': 'Bearer ' + token}
+
+    r = requests.post(url, headers=headers, data={'message': message})
+    return r.json()['status']
+```
+Example when calling the function:
+```
+class NotificationCallback(generic.DetailView):
+    """A class that handles the callback after user authorize notification."""
+
+    def get(self, request, *args, **kwargs):
+        code = request.GET['code'] # get the code
+        token = get_access_token(code) # get the access token
+        send_notification("Hello", token) # send the notification 🎉
+```
+
 
 References
 
