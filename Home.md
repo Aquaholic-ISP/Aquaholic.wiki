@@ -1,5 +1,6 @@
 Project documentation for the Aquaholic web application project.
 
+* [Project Proposal](https://docs.google.com/document/d/1irc5jQ0gtU0D6aTDmX13iVudGqEM9aD3mOgmTQ3bj58/edit?usp=sharing)
 * [[Vision Statement]]
 * [[Requirements]]
 * [[User Stories]]
@@ -15,7 +16,7 @@ Retrospective Summary
 UML Diagram
 * [[UML]]
 
-Others
+Learned Materials
 * [[Send notification via Line]]
 * [[Scheduling tasks via django-crontab]]
 * [[Deploy existing Django project on Pythonanywhere]]
