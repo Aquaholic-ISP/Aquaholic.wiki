@@ -9,8 +9,6 @@ Project documentation for the Aquaholic web application project.
 * [[Iteration2 Plan]] and [Task Board](https://trello.com/b/BJenmbFd/iteration2)
 * [[Iteration3 Plan]] and [Task Board](https://trello.com/b/LbYBi42D/iteration3)
 * [[Iteration4 Plan]] and [Task Board](https://trello.com/b/Ap7KLO06/iteration4)
-
-Retrospective Summary
 * [Retrospective Summary](https://docs.google.com/document/d/1fq6mdlO4NtNSnXuQ7jx4eH2lYdiO3TigkR144iQqLP0/edit?usp=sharing)
 
 UML Diagram
