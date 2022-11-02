@@ -1,3 +1,4 @@
+## Documentation
 Project documentation for the Aquaholic web application project.
 
 * [Project Proposal](https://docs.google.com/document/d/1irc5jQ0gtU0D6aTDmX13iVudGqEM9aD3mOgmTQ3bj58/edit?usp=sharing)
@@ -11,10 +12,10 @@ Project documentation for the Aquaholic web application project.
 * [[Iteration4 Plan]] and [Task Board](https://trello.com/b/Ap7KLO06/iteration4)
 * [Retrospective Summary](https://docs.google.com/document/d/1fq6mdlO4NtNSnXuQ7jx4eH2lYdiO3TigkR144iQqLP0/edit?usp=sharing)
 
-UML Diagram
+## UML Diagram
 * [[UML]]
 
-Learned Materials
+## Learned Materials
 * [[Send notification via Line]]
 * [[Scheduling tasks via django-crontab]]
 * [[Deploy existing Django project on Pythonanywhere]]
