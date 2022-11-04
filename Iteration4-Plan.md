@@ -1,5 +1,5 @@
 ## Goal
-The goal of this iteration is to get input on water intake from the user, selected by the date they choose, and update the progress bar on the home page, including seeing their improvement in water consumption, illustrated by using a bar graph. 
+The goal of this iteration is to get input on water intake from the user, selected by the date they choose, including seeing their improvement in water consumption, illustrated by using a bar graph. 
 
 ## Feature
 1. Create an input page that receives the date and amount of water. The two inputs will store in the database to use in the progress bar and history page.
