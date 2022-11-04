@@ -13,3 +13,4 @@ The goal of this iteration is to get input on water intake from the user, select
 1. Input page receives input correctly and stores it in the database.
 2. After filling out their water intake, the website should redirect back to the home page.
 3. After filling out their water intake, the history should update its bar chart.
+4. The code passed all unit tests.
