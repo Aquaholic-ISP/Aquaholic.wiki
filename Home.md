@@ -14,6 +14,10 @@ Project documentation for the Aquaholic web application project.
 * [Retrospective Summary](https://docs.google.com/document/d/1fq6mdlO4NtNSnXuQ7jx4eH2lYdiO3TigkR144iQqLP0/edit?usp=sharing)
 * [[UML]]
 
+## Code Walk-through
+[Code Review Procedure](https://docs.google.com/document/d/1gT3oQNNFav2mJzvpTpjQub9SMFGICBaGqGdOeVzYkYk/edit?usp=sharing)
+[Code Review Checklist](https://docs.google.com/document/d/1JGnE3ZqEen0HsrWXgADpG49JuyjTftrHBqlb8hQMuJM/edit?usp=sharing)
+[Summary1](https://docs.google.com/document/d/16aKSbUD_AxYHxx8Pmd4BzLqavAepyDXI_wFJisHRQ8U/edit?usp=sharing)
 
 ## Learned Materials
 * [[Send notification via Line]]
