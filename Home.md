@@ -15,8 +15,8 @@ Project documentation for the Aquaholic web application project.
 * [[UML]]
 
 ## Code Walk-through
-[Code Review Procedure](https://docs.google.com/document/d/1gT3oQNNFav2mJzvpTpjQub9SMFGICBaGqGdOeVzYkYk/edit?usp=sharing)
-[Code Review Checklist](https://docs.google.com/document/d/1JGnE3ZqEen0HsrWXgADpG49JuyjTftrHBqlb8hQMuJM/edit?usp=sharing)
+[Code Review Procedure](https://docs.google.com/document/d/1gT3oQNNFav2mJzvpTpjQub9SMFGICBaGqGdOeVzYkYk/edit?usp=sharing) \
+[Code Review Checklist](https://docs.google.com/document/d/1JGnE3ZqEen0HsrWXgADpG49JuyjTftrHBqlb8hQMuJM/edit?usp=sharing)\
 [Summary1](https://docs.google.com/document/d/16aKSbUD_AxYHxx8Pmd4BzLqavAepyDXI_wFJisHRQ8U/edit?usp=sharing)
 
 ## Learned Materials
