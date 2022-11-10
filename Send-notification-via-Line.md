@@ -27,7 +27,7 @@ if __name__ == "__main__":
 ## Way 2: When user give permission on our site, we can get the token from user.
 1. First, developers need to create [Line Notify service](https://notify-bot.line.me/my/services/) of his own application to get the client ID and client secret.
 2. While creating the service, developers have to specify the redirect_uri/callback url, which is the url that will be called after users allow notification from line authorization page.
-3. Then, somewhere in your code redirect user to the link below.
+3. Then, somewhere in your code, redirect user to the link below.
 ```
 url = "https://notify-bot.line.me/oauth/authorize?response_type=code&client_id=**your_service_client_id**&redirect_uri=**your_callback_url**&scope=notify&state=testing123"
 ```
