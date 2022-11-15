@@ -12,4 +12,4 @@ The goal of this iteration is to improve the appearance of the application using
 2. The CSS files working correctly.
 3. Web application still works after deploy on cloud.
 4. The code passes all unit tests.
-5. All code is worked in ```iteration5``` branch and merged into ```main```.
+5. All code is worked in ```iteration6``` branch and merged into ```main```.
