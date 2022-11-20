@@ -11,7 +11,7 @@ Project documentation for the Aquaholic web application project.
 * [[Iteration3 Plan]] and [Task Board](https://trello.com/b/LbYBi42D/iteration3)
 * [[Iteration4 Plan]] and [Task Board](https://trello.com/b/Ap7KLO06/iteration4)
 * [[Iteration5 Plan]] and [Task Board](https://trello.com/b/iTNmVTKH/iteration5)
-* [[Iteration6 Plan]] and [Task Board](https://trello.com/b/iTNmVTKH/iteration6)
+* [[Iteration6 Plan]] and [Task Board](https://trello.com/b/OOPP71AK/iteration6)
 * [Retrospective Summary](https://docs.google.com/document/d/1fq6mdlO4NtNSnXuQ7jx4eH2lYdiO3TigkR144iQqLP0/edit?usp=sharing)
 * [[UML]]
 
