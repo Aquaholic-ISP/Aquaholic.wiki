@@ -72,9 +72,15 @@ After do all the things that constructed above, it will not work yet. You will h
 
 Everything should work smoothly after this.
 
+-------------------
+## Work with static files
+
+[[How to setup static files in Django](https://help.pythonanywhere.com/pages/DjangoStaticFiles/)](https://help.pythonanywhere.com/pages/DjangoStaticFiles/)
 -----------
 Reference:
 
 https://help.pythonanywhere.com/pages/DeployExistingDjangoProject/
 
 https://www.youtube.com/watch?v=1oOr7o3Cx1Y
+
+https://help.pythonanywhere.com/pages/DjangoStaticFiles/
