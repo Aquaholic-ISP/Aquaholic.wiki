@@ -27,6 +27,3 @@ Project documentation for the Aquaholic web application project.
 * [[Deploy existing Django project on Pythonanywhere]]
 * [[Continuous Integration Server using GitHub Actions]]
 * [[Authentication via Line]]
-
-## Application guides
-* [[Connect/Disconnect to line notify]]
