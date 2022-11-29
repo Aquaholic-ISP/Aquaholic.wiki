@@ -23,7 +23,7 @@ Project documentation for the Aquaholic web application project.
 
 ## Learned Materials
 * [[Send notification via Line]]
-* [[Scheduling tasks via django-crontab]]
+* [[Scheduling tasks]]
 * [[Deploy existing Django project on Pythonanywhere]]
 * [[Continuous Integration Server using GitHub Actions]]
 * [[Authentication via Line]]
