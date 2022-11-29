@@ -74,6 +74,10 @@ Everything should work smoothly after this.
 -------------------
 
 ## Work with static files
+In settings.py,
+```
+STATIC_ROOT = os.path.join(BASE_DIR, "static")
+```
 ```
 python manage.py collectstatic
 ```
