@@ -78,6 +78,7 @@ In settings.py,
 ```
 STATIC_ROOT = os.path.join(BASE_DIR, "static")
 ```
+Run this when deploying.
 ```
 python manage.py collectstatic
 ```
