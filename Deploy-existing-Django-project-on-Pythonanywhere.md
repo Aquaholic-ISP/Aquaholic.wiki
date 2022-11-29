@@ -74,7 +74,9 @@ Everything should work smoothly after this.
 -------------------
 
 ## Work with static files
-
+```
+python manage.py collectstatic
+```
 https://help.pythonanywhere.com/pages/DjangoStaticFiles/
 
 -------------------
