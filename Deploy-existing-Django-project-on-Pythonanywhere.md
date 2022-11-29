@@ -82,7 +82,6 @@ Run this when deploying.
 ```
 python manage.py collectstatic
 ```
-https://help.pythonanywhere.com/pages/DjangoStaticFiles/
 
 -------------------
 Reference:
@@ -92,3 +91,6 @@ https://help.pythonanywhere.com/pages/DeployExistingDjangoProject/
 https://www.youtube.com/watch?v=1oOr7o3Cx1Y
 
 https://help.pythonanywhere.com/pages/DjangoStaticFiles/
+
+https://help.pythonanywhere.com/pages/DjangoStaticFiles/
+
