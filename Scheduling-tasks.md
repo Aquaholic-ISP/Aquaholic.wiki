@@ -1,3 +1,4 @@
+## django-crontab (Local development)
 1. Install django-crontab
 > ```
 > pip install django-crontab
@@ -50,6 +51,12 @@ If you want to remove your cron job, run the below command.
 ```
 python manage.py crontab remove
 ```
+## cron-job.org (Deployment)
+1. Create a url that calls a view that do the same tasks as in cron.py.
+2. Visit this [cron-job.org](https://cron-job.org/en/).
+3. Fill out the url who want to send a get request to.
+4. Specify the time interval for the execution
+5. Save
 
 ## References
 [Django cron job tutorial](https://www.youtube.com/watch?v=8Ujs7AyE2as) \
